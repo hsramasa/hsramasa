@@ -41,7 +41,7 @@ My name is Harish Ramasamy and I am a senior at North Carolina State University 
 - Developed GhostHunter, an AI-powered microservice manager that monitors Docker events and health checks to detect when application services fail.
 - Investigated service failures using service state, logs, and metrics, then sent the collected information to Gemma 4 to generate potential fixes.
 - Implemented safeguards to validate AI-generated actions against an allowlist, execute permitted fixes, verify service recovery, retry unsuccessful fixes, and generate postmortem reports.
-- Created for the 2026 HacktoberFest Hackathon with Manav Shah, Declan Leffler, and Liam Hu
+- Created for the 2026 HacktoberFest Hackathon
 
 ## Housing Management Progressive Web Application
 
